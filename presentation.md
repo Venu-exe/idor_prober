@@ -303,6 +303,6 @@ endpoint patterns covering vulnerable, safe, ambiguous, and non-JSON responses.
 
 **IDOR Prober v2.0**
 
-GitHub: https://github.com/Venu-exe/full-recon
+GitHub: https://github.com/Venu-exe/idor_prober
 
 Questions?
