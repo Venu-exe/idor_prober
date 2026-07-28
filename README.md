@@ -82,8 +82,8 @@ sudo pacman -S gcc curl make
 
 ## Build
 ```bash
-git clone https://github.com/Venu-exe/full-recon.git
-cd full-recon/finalyearpro/idor_prober
+git clone https://github.com/Venu-exe/idor_prober.git
+cd idor_prober
 make
 ```
 
